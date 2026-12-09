@@ -57,6 +57,7 @@ smartnvim() {
 
 # Aliases
 alias vi='nvim'
+alias neofetch='fastfetch'
 alias vio='nvim $(fzf -m --preview="bat --color=always {}")'
 
 # Exports
